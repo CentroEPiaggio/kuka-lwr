@@ -35,7 +35,7 @@ Examples of final interface class implementations are found for the [Kuka FRI](l
 ## How to run a real LWR 4+
 
 1. Load the script [`lwr_hw/krl/ros_control.src`](lwr_hw/krl/ros_control.src) and the corresponding [`.dat`](lwr_hw/krl/ros_control.src) on the robot. 
-2. Place the robot in a position where joints 1 and 3 are as bent as possible (at least 45 degrees) to avoid the "__FRI interpolation error__" message. A good way to check this is to go into gravity compensation, and see if the robot enters succesfully in that mode with the configured tool.
+2. Place the robot in a position where joints 1 and 3 are as bent as possible (at least 45 degrees) to avoid the "__FRI interpolation error__" message. A good way to check this is to go into gravity compensation, and see if the robot enters successfully in that mode with the configured tool.
 3. Set the robot in __Position__ control.
 4. Start the script with the grey and green buttons; the scripts stops at a point and should be started again by releasing and pressing again the green button. You can also use the script in semi-automatic mode. 
 5. Start the ROS node, controllers will not start until the handshake is done.
